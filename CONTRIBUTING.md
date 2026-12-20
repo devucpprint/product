@@ -19,7 +19,7 @@ Contributions to this project may include:
 
 Contributions to the underlying PTPGE specification, including terms, product templates, translations, and identity methods, should be submitted through the [PTPGE contribution process](https://ptpge.org/contribute/) or as an Issue in [ptpge/ptpge-specification](https://github.com/ptpge/ptpge-specification).
 
-Proposals for changes to the PTPGE specification are reviewed by the Product ID subcommittee of the Ghent Workgroup. Adopted changes are published in the next specification release, along with the rationale for their adoption.
+Proposals for changes to the PTPGE specification are reviewed in the open. Changes to meaning go to the Product ID subcommittee of the Ghent Workgroup for a recommendation. The Editor of PTPGE Association then decides: adopt, adopt with changes, defer or decline, with the reason stated in each case. Adopted changes are published in the next release. The process is described in [GOVERNANCE.md](https://github.com/ptpge/ptpge-specification/blob/main/GOVERNANCE.md) in ptpge/ptpge-specification.
 
 If a proposed change to this project requires an update to the PTPGE specification, the project maintainers can help coordinate the contribution.
 

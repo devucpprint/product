@@ -87,7 +87,7 @@ The following example illustrates a checkout line item for 500 A5 brochures with
 ```
 
 > [!NOTE]
-> For readability, the configuration bindings are abbreviated in this example. The complete example, with each binding expressed as a URI, is provided in the example file in this repository.
+> For readability, the configuration bindings are abbreviated in this example. The complete example, with each binding expressed as a URI, is provided in [`examples/brochure-a5-single-fold-4-4.json`](examples/brochure-a5-single-fold-4-4.json).
 
 ## Validation Status
 
@@ -105,7 +105,7 @@ The examples provided in this repository have been validated by the Product Team
 
 - **Specification release snapshots.** A tagged release of the PTPGE specification is the proposed basis for the dated snapshot specified in resolution R2.
 - **Compatibility with existing extensions.** An extension with equivalent content has been published since September 2026 as `org.ptpge.print.identity`, where the product object is carried at `item.ptpge`. The existing extension remains valid, and receivers accept either location. Once the coalition's extension is adopted, the existing extension will identify the coalition's extension as the preferred approach.
-- **Mapping to XJDF.** XJDF describes the production job within the print service provider's workflow after the order is placed (resolution R4). More than 500 terms in the vocabulary already include references to XJDF 2.2. Consolidating these mappings into a single document and developing a worked example of mapping a print product object to an XJDF job ticket are proposed as joint activities with CIP4.
+- **Mapping to XJDF.** XJDF describes the production job within the print service provider's workflow after the order is placed (resolution R4). Close to 500 terms in the vocabulary already include references to XJDF 2.2. Consolidating these mappings into a single document and developing a worked example of mapping a print product object to an XJDF job ticket are proposed as joint activities with CIP4.
 
 ## Open Issues
 
@@ -129,7 +129,7 @@ This repository supports the application and integration of the PTPGE specificat
 The appropriate contribution process depends on the scope of the proposed change:
 
 - **Application and integration of the PTPGE specification:** Contributions related to the reference schema, examples, implementation guidance, and supporting documentation should be directed to this repository.
-- **Development of the PTPGE specification:** Contributions related to terms, product templates, translations, and identity methods should be submitted through the [PTPGE contribution process](https://ptpge.org/contribute/) or as an issue in [ptpge/ptpge-specification](https://github.com/ptpge/ptpge-specification). Proposals are reviewed by the Product ID subcommittee of the Ghent Workgroup. Adopted changes are published in the next specification release, along with the rationale for their adoption.
+- **Development of the PTPGE specification:** Contributions related to terms, product templates, translations, and identity methods should be submitted through the [PTPGE contribution process](https://ptpge.org/contribute/) or as an issue in [ptpge/ptpge-specification](https://github.com/ptpge/ptpge-specification). Changes to meaning go to the Product ID subcommittee of the Ghent Workgroup for a recommendation, and the Editor of PTPGE Association decides, with the reason stated. Adopted changes are published in the next release.
 
 Contributions submitted to the wrong repository will be directed to the appropriate project.
 
