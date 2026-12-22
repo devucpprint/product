@@ -1,53 +1,36 @@
 {
-  "$comment": "One line of a UCP checkout: 500 A5 brochures with a single fold, printed 4/4. Everything outside `print_product` is plain UCP; ids, title and amounts are invented. `print_product` conforms to https://ptpge.org/v1/schemas/product-description/1.schema.json. Every URI resolves in PTPGE release 2026-12-18.2. The fingerprint is real and can be recomputed from the configuration with the published method ptpge-cfs/1.",
-  "line_items": [
-    {
-      "id": "li_1",
-      "item": {
-        "id": "brochure-a5-single-fold-4-4",
-        "title": "Brochure A5, single fold, 4/4",
-        "price": 378,
-        "print_product": {
-          "configuration": {
+    "$comment": "print_product: 500 A5 brochures with a single fold, printed 4/4.  `print_product` conforms to https://ptpge.org/v1/schemas/product-description/1.schema.json. Every URI resolves in PTPGE release 2026-12-18.2. The fingerprint is real and can be recomputed from the configuration with the published method ptpge-cfs/1.",
+    "print_product": {
+        "configuration": {
             "product": "https://ptpge.org/v1/ordering/products/brochures",
             "bindings": [
-              {
-                "variable": "https://ptpge.org/v1/variables/configuration/setup-model",
-                "value": "https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/single-fold"
-              },
-              {
-                "variable": "https://ptpge.org/v1/variables/configuration/format",
-                "value": "https://ptpge.org/v1/printing/configurations/formats/a-series/a5"
-              },
-              {
-                "variable": "https://ptpge.org/v1/variables/configuration/orientation",
-                "value": "https://ptpge.org/v1/printing/configurations/orientation/portrait"
-              },
-              {
-                "variable": "https://ptpge.org/v1/variables/features/color-mode",
-                "surface": "outside",
-                "value": "https://ptpge.org/v1/printing/features/colors/cmyk"
-              },
-              {
-                "variable": "https://ptpge.org/v1/variables/features/color-mode",
-                "surface": "inside",
-                "value": "https://ptpge.org/v1/printing/features/colors/cmyk"
-              }
+                {
+                    "variable": "https://ptpge.org/v1/variables/configuration/setup-model",
+                    "value": "https://ptpge.org/v1/printing/configurations/setup-models/folded-sheet/single-fold"
+                },
+                {
+                    "variable": "https://ptpge.org/v1/variables/configuration/format",
+                    "value": "https://ptpge.org/v1/printing/configurations/formats/a-series/a5"
+                },
+                {
+                    "variable": "https://ptpge.org/v1/variables/configuration/orientation",
+                    "value": "https://ptpge.org/v1/printing/configurations/orientation/portrait"
+                },
+                {
+                    "variable": "https://ptpge.org/v1/variables/features/color-mode",
+                    "surface": "outside",
+                    "value": "https://ptpge.org/v1/printing/features/colors/cmyk"
+                },
+                {
+                    "variable": "https://ptpge.org/v1/variables/features/color-mode",
+                    "surface": "inside",
+                    "value": "https://ptpge.org/v1/printing/features/colors/cmyk"
+                }
             ]
-          },
-          "fingerprint": {
+        },
+        "fingerprint": {
             "algorithm": "ptpge-cfs/1",
             "spec": "da650750a6b94bfdda47df9219a7bafcd2e3e4fe19a12c60c82222353748c1db"
-          }
         }
-      },
-      "quantity": 500,
-      "totals": [
-        {
-          "type": "subtotal",
-          "amount": 189000
-        }
-      ]
     }
-  ]
 }
