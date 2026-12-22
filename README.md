@@ -16,14 +16,13 @@ The checkout specification references the [PTPGE specification](https://ptpge.or
 
 ## Technical Framework
 
-> [!NOTE]
-> The resolutions (R1–R6) referenced throughout this document correspond to the decision minutes of the working conference (Initiative Online Print, Munich, 6–7 November 2026). These decisions are also described in Bernd Zipper's white paper [Agentic Print – Print Becomes Infrastructure (PDF)](https://zipcon.de/wp-content/uploads/2026/12/Agentic_Print_White_Paper_v2_0_en.pdf), version 2.0, 6 December 2026, section 1.6.
+The technical framework for this project was established at the coalition's working conference in Munich on November 6–7, 2026, and approved by the Steering Committee on November 10, 2026.
 
-The coalition agreed on the technical framework at its working conference in Munich on 7 November 2026, and the Steering Committee confirmed it on 10 November. Resolution **R1** reads:
+Resolution R1 establishes two complementary specifications with a common contract: a single print product object carried within the checkout line item.
 
-> Two specifications, one contract, two teams: Team 1 Product Description and Team 2 Print Checkout, `dev.ucp.print`; contract = one product object in the line item (template, values as term URIs, fingerprint).
+The Product Team is responsible for defining the print product object. The Checkout Team incorporates the product object into the checkout without redefining it.
 
-The working structure adopted at the conference establishes the Product Team's responsibility for defining the print product object. The Checkout Team incorporates the print product object into the checkout without redefining it.
+See the coalition's [Decision Log](https://github.com/devucpprint/.github/blob/main/DECISIONS.md) for the approved resolutions establishing the scope and technical direction of this work.
 
 ## Print Product Object
 
