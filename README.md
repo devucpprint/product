@@ -86,19 +86,19 @@ The following example illustrates a checkout line item for 500 A5 brochures with
 ```
 
 > [!NOTE]
-> For readability, the configuration bindings are abbreviated in this example. The complete example, with each binding expressed as a URI, is provided in [`examples/brochure-a5-single-fold-4-4.json`](examples/brochure-a5-single-fold-4-4.json).
+> For readability, the configuration bindings are abbreviated in this example. The complete checkout line item example, with each binding expressed as a URI, is provided in [`examples/checkout-line-item-brochure-a5-single-fold-4-4.json`](examples/checkout-line-item-brochure-a5-single-fold-4-4.json). The standalone print product object, independent of the checkout process, is provided in [`examples/print-product-brochure-a5-single-fold-4-4.json`](examples/print-product-brochure-a5-single-fold-4-4.json).
 
 ## Validation Status
 
 The examples provided in this repository have been validated by the Product Team. The following checks were completed:
 
-- The print product object conforms to the published product description schema.
-- The checkout line item conforms to the reference schema, with the product description schema resolved from its published URI.
+- The standalone print product object ([`examples/print-product-brochure-a5-single-fold-4-4.json`](examples/print-product-brochure-a5-single-fold-4-4.json)) conforms to the published PTPGE product description schema.
+- The checkout line item ([`examples/checkout-line-item-brochure-a5-single-fold-4-4.json`](examples/checkout-line-item-brochure-a5-single-fold-4-4.json)) conforms to the reference schema, with the product description schema resolved from its published URI.
 - A malformed fingerprint and a product not defined in the vocabulary are both rejected.
 - The product configuration meets the completeness requirements of the Brochures product template, as verified using the validator at [mcp.ptpge.org](https://mcp.ptpge.org).
 
 > [!NOTE]
-> Validation against the complete UCP checkout schema has not yet been performed. The current example represents a single checkout line item rather than a complete checkout.
+> Validation against the complete UCP checkout schema has not yet been performed. The checkout example represents a single checkout line item rather than a complete checkout.
 
 ## Work in Progress
 
@@ -128,7 +128,9 @@ This repository supports the application and integration of the PTPGE specificat
 The appropriate contribution process depends on the scope of the proposed change:
 
 - **Application and integration of the PTPGE specification:** Contributions related to the reference schema, examples, implementation guidance, and supporting documentation should be directed to this repository.
-- **Development of the PTPGE specification:** Contributions related to terms, product templates, translations, and identity methods should be submitted through the [PTPGE contribution process](https://ptpge.org/contribute/) or as an issue in [ptpge/ptpge-specification](https://github.com/ptpge/ptpge-specification). Changes to meaning go to the Product ID subcommittee of the Ghent Workgroup for a recommendation, and the Editor of PTPGE Association decides, with the reason stated. Adopted changes are published in the next release.
+- **Development of the PTPGE specification:** Contributions related to terms, product templates, translations, and identity methods should be submitted through the [PTPGE contribution process](https://ptpge.org/contribute/) or as an issue in [ptpge/ptpge-specification](https://github.com/ptpge/ptpge-specification). Changes to meaning go to the Product ID subcommittee of the Ghent Workgroup for a recommendation, and the Editor of PTPGE Association decides, with the reason stated.
+
+Adopted changes are published in the next release.
 
 Contributions submitted to the wrong repository will be directed to the appropriate project.
 
