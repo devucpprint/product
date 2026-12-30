@@ -42,7 +42,7 @@ The Agentic Print Industry Coalition uses `ucpprint.org` as the working domain f
 
 The integration has two components:
 
-1. **Location:** The print product object is carried within the checkout line item at `line_items[].item.print_product`.
+1. **Location:** The current reference implementation carries the print product object within the checkout line item at `line_items[].item.print_product`. The final integration structure will be determined in collaboration with the Checkout Team.
 2. **Schema reference:** The checkout schema references the published PTPGE product description schema. It does not define additional terms, product templates, or product description rules.
 
 ```json
@@ -108,6 +108,7 @@ The examples provided in this repository have been validated by the Product Team
 
 ## Open Issues
 
+- **Checkout integration structure.** Determine whether an additional level of indirection is needed when incorporating the print product object into a checkout line item to accommodate print-specific checkout features, such as file upload URLs. This is to be addressed in collaboration with the Checkout Team without redefining the print product object.
 - **Cross-domain schema references.** The reference schema points from the coalition's domain to the product description schema at `ptpge.org`. Whether UCP permits schema references across domains remains to be confirmed.
 - **Proposed terms.** During the public beta of the PTPGE specification, all terms have the status `proposed`, and their definitions may be refined. Term URIs remain unchanged, and because the fingerprint is computed from these URIs, changes to term definitions do not affect the fingerprint. The scope and requirements of the "v1 freeze" identified in resolution R5 remain to be defined.
 - **Complete checkout example.** The current example represents a single checkout line item. A complete checkout example, validated against the UCP checkout schema, remains to be developed in collaboration with the Checkout Team.
